@@ -1,0 +1,21 @@
+### GET Request
+GET http://127.0.0.1:5000/items
+
+###
+
+### POST Request
+POST http://127.0.0.1:5000/items
+Content-Type: application/json
+
+{
+    "name": "Python Book",
+    "price": 450
+}
+### TEST INVALID INPUT
+POST http://127.0.0.1:5000/items
+Content-Type: application/json
+
+{
+    "name": "",
+    "price": -100
+}
